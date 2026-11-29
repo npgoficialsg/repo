@@ -12,8 +12,8 @@
       "versionDate": "2026-01-01",
       "localizedDescription": "Geode mod loader for Geometry Dash.",
       "downloadURL": "https://raw.githubusercontent.com/npgoficialsg/repo/main/com.geode.launcher_1.6.1.ipa",
-      "iconURL": "https://dashboardicons.com/icons/external/geode/geode.png",
-      "tintColor": "00CC4A",
+      "iconURL": "https://raw.githubusercontent.com/npgoficialsg/repo/main/Geode.png",
+      "tintColor": "CC4A8F",
       "size": 13257515,
       "screenshotURLs": []
     }
