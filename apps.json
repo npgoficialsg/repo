@@ -1,6 +1,7 @@
 {
-  "name": "My Source",
+  "name": "NPG Source",
   "identifier": "com.npg.source",
+  "iconURL": "https://cdn.jsdelivr.net/gh/npgoficialsg/repo/icon.png",
   "apps": [
     {
       "name": "Geode",
@@ -12,7 +13,6 @@
       "downloadURL": "https://npgoficialsg.github.io/repo/com.geode.launcher_1.6.1.ipa",
       "size": 13257515,
       "minOSVersion": "14.0",
-      "iconURL": "",
       "screenshots": []
     }
   ],
