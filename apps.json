@@ -1,0 +1,20 @@
+{
+  "name": "My Source",
+  "identifier": "com.npg.source",
+  "apps": [
+    {
+      "name": "Geode",
+      "bundleIdentifier": "com.geode.launcher",
+      "developerName": "Geode Team",
+      "version": "1.6.1",
+      "versionDate": "2026-01-01T00:00:00Z",
+      "localizedDescription": "Geode mod loader for Geometry Dash.",
+      "downloadURL": "https://npgoficialsg.github.io/repo/com.geode.launcher_1.6.1.ipa",
+      "size": 13257515,
+      "minOSVersion": "14.0",
+      "iconURL": "",
+      "screenshots": []
+    }
+  ],
+  "news": []
+}
