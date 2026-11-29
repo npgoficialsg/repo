@@ -1,6 +1,7 @@
 {
   "name": "NPG Source",
   "identifier": "com.npg.source",
+  "sourceURL": "https://npgoficialsg.github.io/repo/apps.json",
   "apps": [
     {
       "name": "Geode",
@@ -11,12 +12,10 @@
       "versionDate": "2026-01-01",
       "localizedDescription": "Geode mod loader for Geometry Dash.",
       "downloadURL": "https://npgoficialsg.github.io/repo/com.geode.launcher_1.6.1.ipa",
-      "size": 13257515,
-      "minOSVersion": "14.0",
       "iconURL": "https://github.com/geode-sdk/geode/raw/main/resources/logos/geode-circle.png",
       "tintColor": "00CC4A",
-      "screenshots": [],
-      "permissions": []
+      "size": 13257515,
+      "screenshotURLs": []
     }
   ],
   "news": []
