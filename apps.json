@@ -12,7 +12,7 @@
       "versionDate": "2026-01-01",
       "localizedDescription": "Geode mod loader for Geometry Dash.",
       "downloadURL": "https://raw.githubusercontent.com/npgoficialsg/repo/main/com.geode.launcher_1.6.1.ipa",
-      "iconURL": "https://raw.githubusercontent.com/geode-sdk/geode/main/loader/resources/logos/geode-circle.png",
+      "iconURL": "https://cdn.geode-sdk.org/icon.png",
       "tintColor": "00CC4A",
       "size": 13257515,
       "screenshotURLs": []
